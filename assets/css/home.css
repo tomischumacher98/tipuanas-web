@@ -113,9 +113,9 @@
 .why__diffs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 28px;
 }
-.diff-item { text-align: center; padding: 4px 8px; }
+.diff-item { text-align: center; padding: 4px 0; }
 .diff-item__icon { font-size: 1.4rem; margin-bottom: 10px; display: block; }
 .diff-item__title {
   font-family: var(--font-display);
@@ -251,10 +251,14 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
-  .why__diffs { grid-template-columns: repeat(3, 1fr); }
   .cat-grid { grid-template-columns: repeat(2, 1fr); }
   .review-card { min-width: calc(50% - 10px); }
 }
+/* abajo de 900px los 3 titulos ya no entran en una linea cada uno */
+@media (max-width: 899px) {
+  .why__diffs { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 768px) {
   .hero { min-height: 92vh; }
   .hero .container { padding-top: 48px; padding-bottom: 48px; }
